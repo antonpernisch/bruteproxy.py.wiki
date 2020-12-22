@@ -47,4 +47,4 @@ BP.py> run
 ```
 and the BruteProxy will start sending the custom request created in `request.json`. 
 
-**PLEASE NOTE THAT CURRENTLY, IF `custom_request` IS SET TO `True`, `username_parameter` AND `password_parameter` WILL BE IGNORED AND THE NAMES WRITTEN IN THE `request.json` FILE WILL BE USED INSTEAD. HOWEVER, THIS WAS UNPLANNED AND IS SUBJECT TO CHANGE IN UPCOMING PATCH BY ADDING `$username_parameter$` AND `$password_parameter` VARIABLES. FOR NOW, PLEASE KEEP THAT IN MIND.**
+**PLEASE NOTE THAT CURRENTLY, IF `custom_request` IS SET TO `True`, `username_parameter` AND `password_parameter` WILL BE IGNORED AND THE NAMES WRITTEN IN THE `request.json` FILE WILL BE USED INSTEAD. HOWEVER, THIS WAS UNPLANNED AND IS SUBJECT TO CHANGE IN UPCOMING PATCH BY ADDING `$username_parameter$` AND `$password_parameter$` VARIABLES. FOR NOW, PLEASE KEEP THAT IN MIND.**
