@@ -1,5 +1,3 @@
-# Custom request template feature
-
 ### Objectives for this page
 * Explain what this feature is
 * Explain how to set up the required files and settings
