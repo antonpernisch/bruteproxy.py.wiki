@@ -86,8 +86,8 @@ We can see that right now (after just starting the framework), all values are un
 ```sh
 BP.py> set target <URL/IPv4 address>
 ```
-target is address of the script that we are attacking. Right now, only possible method is attacking a POST HTTP or HTTPS script, that is working with two POST arguments: `username` as username and `password` as password, however this will change soon and customization will be possible. Note that value here can be URL with domain name or IPv4 address, but both of them **must** start with `http://` or `https://`, otherwise it will give you an error.
-Also, make sure that the address of **the script** is there, not the address of the actaul login form. You can get this address by analyzing the login process by tools like Burpsuite etc., you know what I'm talking about...
+target is address of the script that we are attacking. Right now, you can attack by GET or POST - HTTP or HTTPS methods and you have option to customise the request however you want - just take a look at `custom_request` parameter and Custom request template feature on GitHub wiki. Note that value here can be URL with domain name or IPv4 address, but both of them **must** start with `http://` or `https://`, otherwise it will give you an error.
+Also, make sure that the address of **the script** is there, not the address of the actaul login form. You can get this address by analyzing the login process with tools like Burpsuite etc., you know what I'm talking about...
 
 ### wordlist
 **Usage:**
