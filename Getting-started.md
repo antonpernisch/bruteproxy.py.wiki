@@ -81,7 +81,7 @@ you will get something like this:
 
 We can see that right now (after just starting the framework), some values are unset and some have default values on them. Let's fix that using `set` command. Syntax of this command is `set <parameter to set> <value to be set up>`. You can display all available parameters by executing `set options`. However, here, we'll show how to set up required parameters, that are essential before running the attack.
 
-**Each parameter is explained in *Setup parameters* section in wiki, these are only 6 basic ones that provide only basic attack**
+**Other parameters shown in `values` are parameters for individual features. More about them is in the Features section on the wiki.**
 
 ### target
 **Usage:**
