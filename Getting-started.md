@@ -88,7 +88,7 @@ We can see that right now (after just starting the framework), some values are u
 ```sh
 BP.py> set target <URL/IPv4 address>
 ```
-target is the address of the script that we are attacking. You can attack by GET or POST - HTTP or HTTPS methods and you have the option to customize the request however you want - just take a look at the *Customizing request* article on the wiki. Note that value here can be URL with a domain name or IPv4 address, but both of them **must** start with `http://` or `https://` and **must** be a valid address, otherwise it will give you an error.
+target is the address of the script that we are attacking. You can attack by GET or POST - HTTP or HTTPS methods and you have the option to customize the request however you want. Note that value here can be URL with a domain name or IPv4 address, but both of them **must** start with `http://` or `https://` and **must** be a valid address, otherwise it will give you an error.
 Also, make sure that the address of **the script** is there, not the address of the actual login form. You can get this address by analyzing the login process with tools like Burpsuite etc., you know what I'm talking about...
 
 ### wordlist
