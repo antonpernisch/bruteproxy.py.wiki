@@ -9,7 +9,7 @@ $ python3 --version
 ```
 If you get `Python 3.x.x` as a response, Python3 **is** installed. However, if not and you'll get an error message that the command is unknown, just type:
 ```sh
-$ sudo apt install python3.8
+$ sudo apt install python3
 ```
 and you should be fine. If not, please do a small research on how to install Python3, focus of this article is not an installation of Python3.
 
